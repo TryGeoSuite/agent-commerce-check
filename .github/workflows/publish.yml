@@ -116,9 +116,5 @@ jobs:
 
       - name: Publish
         if: steps.ver.outputs.publish == 'true'
-        # Trusted publishing (OIDC) first. npm can only trust a workflow for a
-        # package that already exists, so the very first release falls back to
-        # the organization's NPM_TOKEN.
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        # Trusted publishing (OIDC): the workflow is trusted on npmjs.com.
         run: npm publish --access public --provenance

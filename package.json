@@ -1,6 +1,6 @@
 {
   "name": "@geosuite/agent-commerce-check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Can AI shopping agents find an online shop, read its products and buy from it? Checks schema.org product data, the Universal Commerce Protocol profile (/.well-known/ucp) and the Agentic Commerce Protocol file (/.well-known/acp.json). CLI, library and web page, zero dependencies.",
   "type": "module",
   "license": "MIT",
