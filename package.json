@@ -1,0 +1,60 @@
+{
+  "name": "@geosuite/agent-commerce-check",
+  "version": "0.1.0",
+  "description": "Can AI shopping agents find an online shop, read its products and buy from it? Checks schema.org product data, the Universal Commerce Protocol profile (/.well-known/ucp) and the Agentic Commerce Protocol file (/.well-known/acp.json). CLI, library and web page, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Matteo Perino <matte97.p@gmail.com> (https://github.com/matte97p)",
+  "contributors": [
+    "Matteo Perino <matte97.p@gmail.com> (https://github.com/matte97p)",
+    "GeoSuite (https://trygeosuite.it)"
+  ],
+  "homepage": "https://agent-commerce-check.geosuite.workers.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGeoSuite/agent-commerce-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TryGeoSuite/agent-commerce-check/issues"
+  },
+  "keywords": [
+    "agentic-commerce",
+    "ucp",
+    "universal-commerce-protocol",
+    "acp",
+    "agentic-commerce-protocol",
+    "ai-agents",
+    "shopping-agents",
+    "schema.org",
+    "product-structured-data",
+    "ecommerce",
+    "shopify",
+    "woocommerce",
+    "geo",
+    "generative-engine-optimization"
+  ],
+  "bin": {
+    "agent-commerce-check": "bin/cli.js",
+    "geosuite-agent-commerce-check": "bin/cli.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./check": "./src/check.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "for f in src/*.js bin/cli.js web/worker.js web/page.js web/theme.js test/*.js; do node --check \"$f\" || exit 1; done",
+    "test": "node --test test/*.test.js",
+    "coverage": "node --experimental-test-coverage --test test/*.test.js"
+  }
+}
